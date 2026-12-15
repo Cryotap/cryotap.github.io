@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" style="--accent:#c9531a;--on-accent:#ffffff">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of service - FerroFiles</title>
+<meta name="description" content="The terms for using FerroFiles.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><span class="logo" aria-hidden="true"></span>Cryotap's Apps</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav"><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot" src="../assets/icon-192.png" alt="">Rusty<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#ff3347;--on-accent:#ffffff"><div class="menu-h">Rusty</div><a href="../Rusty.html">Overview</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html">Support</a></div></div><div class="dd cur"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot sq" src="../assets/ferrofiles-192.png" alt="">FerroFiles<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c9531a;--on-accent:#ffffff"><div class="menu-h">FerroFiles</div><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a></div></div></nav></div></header>
+<div class="subbar" style="--accent:#c9531a;--on-accent:#ffffff"><div class="subbar-in"><img class="dot sq" src="../assets/ferrofiles-192.png" alt=""><strong>FerroFiles</strong><nav aria-label="FerroFiles pages"><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html" aria-current=page>Terms</a><a href="../ferrofiles/support.html">Support</a></nav></div></div><main>
+<h1 class="page">Terms of service</h1>
+<p class="meta">App: FerroFiles (file manager) &middot; Developer: Cryotap &middot; Last updated: 15 December 2026</p>
+
+<h2>1. Using FerroFiles</h2>
+<p>By installing or using FerroFiles you agree to these terms. If you do not agree, please uninstall the app. FerroFiles is a general-purpose file manager for people aged 18 and over. It is free to use and shows no ads.</p>
+
+<h2>2. Your responsibilities</h2>
+<ul>
+<li>Use FerroFiles lawfully. You are responsible for the files you open, change, delete and share.</li>
+<li>Do not use FerroFiles to harm others, break the law, or attack or disrupt any service.</li>
+<li>Keep your device and archive passwords secure. A forgotten archive password cannot be recovered.</li>
+</ul>
+
+<h2>3. Deleting and changing files</h2>
+<p>FerroFiles can move, overwrite, compress and permanently delete files. Delete-for-good and emptying the bin cannot be undone, and moves between drives can be interrupted if the system closes the app. Keep backups of files you care about.</p>
+
+<h2>4. Archives</h2>
+<p>FZS and FZX are our own formats and can only be opened by FerroFiles. Zip encryption hides file contents but not file names, and has not been hardened against timing attacks. Do not rely on it for highly sensitive data. An archive that opens without errors is not proven free of harmful files.</p>
+
+<h2>5. Installing apps</h2>
+<p>If you open an APK from FerroFiles, Android's installer takes over and asks for your confirmation. You are responsible for the apps you choose to install.</p>
+
+<h2>6. No warranty</h2>
+<p>FerroFiles is provided "as is" and "as available". We do not promise that it will be error-free, uninterrupted or suitable for a particular purpose. Nothing in these terms limits any rights you have under consumer law that cannot be excluded.</p>
+
+<h2>7. Limit of liability</h2>
+<p>To the extent the law allows, Cryotap is not liable for loss of data, loss of access, or any indirect or consequential loss arising from your use of FerroFiles. Nothing here limits liability that cannot lawfully be limited, such as for death or personal injury caused by negligence, or for fraud.</p>
+
+<h2>8. Ownership</h2>
+<p>FerroFiles and its design belong to Cryotap, apart from third-party components that keep their own licences. You keep ownership of your own files and data.</p>
+
+<h2>9. Changes and ending</h2>
+<p>We may update these terms and the app. When we change them we will update the date at the top. You can stop using FerroFiles at any time by uninstalling it.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about these terms: <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a>.</p>
+
+</main>
+<footer><div class="foot-in"><a href="../index.html">All apps</a><a href="../FerroFiles.html">FerroFiles</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a><span>&copy; 2026 Cryotap. FerroFiles is an independent app.</span></div></footer>
+<script>
+(function(){
+var nav=document.querySelector('.nav'),burger=nav.querySelector('.burger');
+function closeAll(except){nav.querySelectorAll('.dd.open').forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false')}})}
+nav.querySelectorAll('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+burger.addEventListener('click',function(e){e.stopPropagation();var o=!nav.classList.contains('show');nav.classList.toggle('show',o);burger.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(){closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();nav.classList.remove('show');burger.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>

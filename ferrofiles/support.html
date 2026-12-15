@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" style="--accent:#c9531a;--on-accent:#ffffff">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support - FerroFiles</title>
+<meta name="description" content="Help and contact details for FerroFiles.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><span class="logo" aria-hidden="true"></span>Cryotap's Apps</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav"><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot" src="../assets/icon-192.png" alt="">Rusty<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#ff3347;--on-accent:#ffffff"><div class="menu-h">Rusty</div><a href="../Rusty.html">Overview</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html">Support</a></div></div><div class="dd cur"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot sq" src="../assets/ferrofiles-192.png" alt="">FerroFiles<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c9531a;--on-accent:#ffffff"><div class="menu-h">FerroFiles</div><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a></div></div></nav></div></header>
+<div class="subbar" style="--accent:#c9531a;--on-accent:#ffffff"><div class="subbar-in"><img class="dot sq" src="../assets/ferrofiles-192.png" alt=""><strong>FerroFiles</strong><nav aria-label="FerroFiles pages"><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html" aria-current=page>Support</a></nav></div></div><main>
+<h1 class="page">Support</h1>
+<p class="meta">Get help with FerroFiles.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a> and include your device, its Android, Windows or Linux version, the FerroFiles version and what happened. We aim to reply within a few days.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>FerroFiles cannot see my files on Android</h3>
+<p>Grant <strong>All files access</strong> in Android Settings &rarr; Apps &rarr; FerroFiles &rarr; Permissions. Without it, Android hides most storage from the app.</p>
+
+<h3>How do I get deleted files back?</h3>
+<p>Open the bin from the menu (Android) or the sidebar (desktop) and choose Restore. You can also undo a recent delete or move. Files deleted for good cannot be restored.</p>
+
+<h3>Which archive formats work?</h3>
+<p>FerroFiles opens zip, 7z, tar, tar.gz, tar.xz, gz, xz, and its own FZS and FZX. It creates zip, 7z, tar, tar.gz, gz, FZS and FZX. It does not support RAR. See the table on the <a href="../FerroFiles.html">FerroFiles page</a>.</p>
+
+<h3>Why can't I make an encrypted 7z?</h3>
+<p>7z archives are created without a password. Use zip (AES-256) when you need a password.</p>
+
+<h3>A video will not play</h3>
+<p>Which video formats work depends on your phone's own decoders. Try a different format or a dedicated video player.</p>
+
+<h3>Drag and drop does not work on Linux</h3>
+<p>On Wayland desktops FerroFiles runs through XWayland so that drag and drop works. Setting <code>FERROFILES_WAYLAND=1</code> makes it use Wayland directly, but drag and drop then stops working.</p>
+
+<h3>How do I delete my data?</h3>
+<p>Empty the bin and delete any <code>.FerroBin</code> folders, or uninstall the app. FerroFiles has no accounts and keeps no data about you on any server. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Report a security problem</h2>
+<p>Please email <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a> with the subject "Security" and give us a reasonable chance to fix it before you share details publicly.</p>
+
+</main>
+<footer><div class="foot-in"><a href="../index.html">All apps</a><a href="../FerroFiles.html">FerroFiles</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a><span>&copy; 2026 Cryotap. FerroFiles is an independent app.</span></div></footer>
+<script>
+(function(){
+var nav=document.querySelector('.nav'),burger=nav.querySelector('.burger');
+function closeAll(except){nav.querySelectorAll('.dd.open').forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false')}})}
+nav.querySelectorAll('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+burger.addEventListener('click',function(e){e.stopPropagation();var o=!nav.classList.contains('show');nav.classList.toggle('show',o);burger.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(){closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();nav.classList.remove('show');burger.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" style="--accent:#ff3347;--on-accent:#ffffff">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support - Rusty</title>
+<meta name="description" content="Help and contact details for Rusty.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><span class="logo" aria-hidden="true"></span>Cryotap's Apps</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav"><div class="dd cur"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot" src="../assets/icon-192.png" alt="">Rusty<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#ff3347;--on-accent:#ffffff"><div class="menu-h">Rusty</div><a href="../Rusty.html">Overview</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html">Support</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot sq" src="../assets/ferrofiles-192.png" alt="">FerroFiles<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c9531a;--on-accent:#ffffff"><div class="menu-h">FerroFiles</div><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a></div></div></nav></div></header>
+<div class="subbar" style="--accent:#ff3347;--on-accent:#ffffff"><div class="subbar-in"><img class="dot" src="../assets/icon-192.png" alt=""><strong>Rusty</strong><nav aria-label="Rusty pages"><a href="../Rusty.html">Overview</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html" aria-current=page>Support</a></nav></div></div><main>
+<h1 class="page">Support</h1>
+<p class="meta">Get help with Rusty.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a> and include your Android version, the Rusty version (Settings &rarr; About) and what happened. We aim to reply within a few days.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How do I update Rusty?</h3>
+<p>Google Play updates Rusty automatically. You can also open Rusty's <a href="https://play.google.com/store/apps/details?id=com.rustbrowser.app">Google Play page</a> and tap Update. Your data is kept.</p>
+
+<h3>"App not installed" appears when I update</h3>
+<p>This happens when the installed copy was signed with a different key. Back up your bookmarks first (Settings &rarr; Downloads and data &rarr; Back up), uninstall the old copy once, then install the new one.</p>
+
+<h3>How do I use the VPN?</h3>
+<p>Rusty connects to a WireGuard server that you provide. Import your <code>.conf</code> file from the VPN button in the menu, then turn it on. Rusty does not supply VPN servers.</p>
+
+<h3>How do I install extensions?</h3>
+<p>Open an extension's page on the Chrome Web Store inside Rusty and tap the install banner. Extensions that rely on background pages or pop-ups are not supported.</p>
+
+<h3>How do I delete my data?</h3>
+<p>Open Settings and use the clear data options, or uninstall the app. Rusty has no accounts and keeps no data about you on any server. See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h3>A website doesn't work properly</h3>
+<p>Try turning off the ad blocker for that site from the padlock menu, switching to desktop site, or reloading. Tell us the address and we will take a look.</p>
+
+<h2>Report a security problem</h2>
+<p>Please email <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a> with the subject "Security" and give us a reasonable chance to fix it before you share details publicly.</p>
+
+</main>
+<footer><div class="foot-in"><a href="../index.html">All apps</a><a href="../Rusty.html">Rusty</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html">Support</a><span>&copy; 2026 Cryotap. Rusty is an independent browser and is not affiliated with Google, Opera, Brave or Mozilla.</span></div></footer>
+<script>
+(function(){
+var nav=document.querySelector('.nav'),burger=nav.querySelector('.burger');
+function closeAll(except){nav.querySelectorAll('.dd.open').forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false')}})}
+nav.querySelectorAll('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+burger.addEventListener('click',function(e){e.stopPropagation();var o=!nav.classList.contains('show');nav.classList.toggle('show',o);burger.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(){closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();nav.classList.remove('show');burger.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>

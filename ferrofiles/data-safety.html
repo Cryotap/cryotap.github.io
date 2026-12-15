@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" style="--accent:#c9531a;--on-accent:#ffffff">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data safety - FerroFiles</title>
+<meta name="description" content="A plain summary of what FerroFiles does with data.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in"><a class="brand" href="../index.html"><span class="logo" aria-hidden="true"></span>Cryotap's Apps</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav"><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot" src="../assets/icon-192.png" alt="">Rusty<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#ff3347;--on-accent:#ffffff"><div class="menu-h">Rusty</div><a href="../Rusty.html">Overview</a><a href="../rusty/privacy.html">Privacy policy</a><a href="../rusty/data-safety.html">Data safety</a><a href="../rusty/terms.html">Terms</a><a href="../rusty/support.html">Support</a></div></div><div class="dd cur"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot sq" src="../assets/ferrofiles-192.png" alt="">FerroFiles<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c9531a;--on-accent:#ffffff"><div class="menu-h">FerroFiles</div><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a></div></div></nav></div></header>
+<div class="subbar" style="--accent:#c9531a;--on-accent:#ffffff"><div class="subbar-in"><img class="dot sq" src="../assets/ferrofiles-192.png" alt=""><strong>FerroFiles</strong><nav aria-label="FerroFiles pages"><a href="../FerroFiles.html">Overview</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html" aria-current=page>Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a></nav></div></div><main>
+<h1 class="page">Data safety</h1>
+<p class="meta">A plain summary for FerroFiles. Read the full <a href="privacy.html">privacy policy</a> for details. Last updated: 15 December 2026.</p>
+
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Answer</th></tr>
+<tr><td>Does Cryotap collect your data?</td><td>No. Cryotap runs no server, and the Android app has no internet permission.</td></tr>
+<tr><td>Does Cryotap sell or share your data?</td><td>No.</td></tr>
+<tr><td>Accounts or sign-in?</td><td>None. There is no account to create or delete.</td></tr>
+<tr><td>Ads?</td><td>None.</td></tr>
+<tr><td>Analytics or crash reporting?</td><td>None.</td></tr>
+<tr><td>Third-party libraries that collect data?</td><td>None. The file engine is written without third-party libraries.</td></tr>
+<tr><td>Where are settings, bookmarks and the bin kept?</td><td>Only on your device.</td></tr>
+<tr><td>Is data encrypted?</td><td>Nothing is sent anywhere. Zip archives you create can be protected with AES-256, which hides file contents but not file names.</td></tr>
+<tr><td>Can you delete your data?</td><td>Yes: empty the bin and any <code>.FerroBin</code> folders, or uninstall the app.</td></tr>
+</table></div>
+
+<h2>Permissions (Android)</h2>
+<ul>
+<li><strong>All files access:</strong> to browse and manage the files you choose to work with.</li>
+<li><strong>Install packages:</strong> to open an APK in Android's installer when you tap it. You confirm every install.</li>
+<li><strong>Foreground service (media playback) and wake lock:</strong> to keep music playing in the background.</li>
+</ul>
+<p>There is no internet, camera, microphone, location, contacts or phone permission.</p>
+
+</main>
+<footer><div class="foot-in"><a href="../index.html">All apps</a><a href="../FerroFiles.html">FerroFiles</a><a href="../ferrofiles/privacy.html">Privacy policy</a><a href="../ferrofiles/data-safety.html">Data safety</a><a href="../ferrofiles/terms.html">Terms</a><a href="../ferrofiles/support.html">Support</a><span>&copy; 2026 Cryotap. FerroFiles is an independent app.</span></div></footer>
+<script>
+(function(){
+var nav=document.querySelector('.nav'),burger=nav.querySelector('.burger');
+function closeAll(except){nav.querySelectorAll('.dd.open').forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false')}})}
+nav.querySelectorAll('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+burger.addEventListener('click',function(e){e.stopPropagation();var o=!nav.classList.contains('show');nav.classList.toggle('show',o);burger.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(){closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();nav.classList.remove('show');burger.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>

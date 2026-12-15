@@ -1,0 +1,89 @@
+<h1 class="page">Privacy policy</h1>
+<p class="meta">App: Rusty (Android browser) &middot; Developer: Cryotap &middot; Last updated: 26 November 2026</p>
+
+<div class="callout"><strong>In short:</strong> Rusty has no accounts and no analytics. It shows small banner ads in a few Settings pages, supplied by Google AdMob. Cryotap does not run any server that receives your browsing data, and does not sell your personal information. Your bookmarks, history and settings are stored only on your device.</div>
+
+<h2>1. Who we are</h2>
+<p>Rusty is a web browser for Android published by Cryotap ("we", "us"). You can contact us at <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a>.</p>
+
+<h2>2. Information we collect</h2>
+<p><strong>We do not collect any personal information ourselves.</strong> Rusty does not have user accounts, does not ask for your name, email address or phone number, and does not include analytics or crash-reporting software. The only advertising software is the Google AdMob SDK described in section 4. We do not receive your browsing history, searches, bookmarks, location, files, contacts or any other data from the app.</p>
+
+<h2>3. Information stored on your device</h2>
+<p>To work as a browser, Rusty stores the following <em>only on your device</em>, inside the app's private storage:</p>
+<ul>
+<li>Browsing history, open tabs, bookmarks, speed dials and groups.</li>
+<li>Your settings and choices (for example theme, search engine and privacy options).</li>
+<li>Cookies, cached files and site data created by the websites you visit.</li>
+<li>Pages you choose to save for offline reading, and extensions you install along with their stored data.</li>
+<li>Your VPN configuration, if you import one.</li>
+<li>Files you download (these are saved to your Downloads folder), and backup files you choose to create.</li>
+</ul>
+<p>Private tabs do not save history, and their cookies and site data are removed when you close your last private tab. You can erase everything at any time (see section 9).</p>
+
+<h2>4. Connections the app makes</h2>
+<p>Rusty connects to the internet to load the pages you ask for. Some features also contact third-party services. When they do, that service receives the normal technical information of any internet request, such as your IP address, and the specific data listed here. We do not receive any of it.</p>
+<div class="tablewrap"><table>
+<tr><th>Feature</th><th>Who receives data</th><th>What is sent</th></tr>
+<tr><td>Browsing</td><td>The websites you visit</td><td>Normal web requests. Each website's own privacy policy applies.</td></tr>
+<tr><td>Searching</td><td>Your chosen search engine (DuckDuckGo by default; Google, Bing, Brave Search, Startpage or Ecosia if you pick them)</td><td>The words you search for.</td></tr>
+<tr><td>Search suggestions (can be turned off in Settings)</td><td>DuckDuckGo</td><td>The text you type in the address bar, to suggest searches.</td></tr>
+<tr><td>Translate pages to my language (off by default)</td><td>Google Translate</td><td>The address of pages written in another language, so they can be translated.</td></tr>
+<tr><td>Mods you add yourself (off until you import one)</td><td>Whatever the mod's author wrote it to contact</td><td>Mods are files you choose to import. You see what a mod can do before adding it, and you can remove it at any time. Rusty does not send anything to mod authors.</td></tr>
+<tr><td>Skip sponsors and intros in videos (off by default)</td><td>SponsorBlock service (sponsor.ajay.app)</td><td>A short hash prefix of the video ID you are watching.</td></tr>
+<tr><td>Website icons on the start page (can be turned off in Settings)</td><td>Google favicon service</td><td>The domain names of the sites on your speed dials, to fetch their icons.</td></tr>
+<tr><td>Banner ads in Settings (not shown in kid safe mode)</td><td>Google AdMob</td><td>Your advertising ID, IP address, approximate location (and precise location if you have allowed Rusty to use location), information about installed apps, and ad interactions, so a banner can be chosen and shown. Google also collects diagnostic and performance information about its ad software. Without the Personalised ads switch (Settings &rarr; About, off by default) ads are not personalised. Google's privacy policy applies. Ads only appear on a few Settings pages, never on websites you visit.</td></tr>
+<tr><td>Tor routing (only if you turn it on)</td><td>The Orbot app on your device, then the Tor network</td><td>Page traffic, sent to Orbot on your phone. Rusty does not run Tor itself.</td></tr>
+<tr><td>Ad blocker lists</td><td>easylist.to and GitHub (raw.githubusercontent.com)</td><td>A request to download public filter lists. No personal data is sent.</td></tr>
+<tr><td>Installing Chrome extensions</td><td>Google (Chrome Web Store)</td><td>The ID of the extension you choose to install.</td></tr>
+<tr><td>Translate page (only if you choose it)</td><td>Google Translate</td><td>The address of the page you want translated.</td></tr>
+<tr><td>Voice search (only if you choose it)</td><td>Your device's speech recognition service (for example Google)</td><td>Your voice recording, handled by that service. Rusty only receives the resulting text.</td></tr>
+<tr><td>VPN (only if you turn it on)</td><td>The WireGuard server in the configuration you provided</td><td>Your internet traffic, encrypted. See section 5.</td></tr>
+</table></div>
+<p>Page rendering is performed by the Android System WebView, a component of Android maintained by Google. We do not control it.</p>
+
+<h2>5. The built-in VPN</h2>
+<p>Rusty includes a WireGuard VPN <em>client</em>. We do not provide, operate or recommend any VPN servers. The VPN only works if you import your own WireGuard configuration, and it only starts when you turn it on. It uses Android's VpnService to send your device's internet traffic through the server in your configuration. The tunnel is run locally by the app. We do not see, log, store or share your traffic, your configuration or your IP address. The operator of the VPN server you choose can see your traffic and their own privacy policy applies to it.</p>
+
+<h2>6. Permissions</h2>
+<ul>
+<li><strong>Internet and network state:</strong> to load web pages and know when you are offline.</li>
+<li><strong>Camera, microphone and location:</strong> only used when a website you visit asks for them, Rusty asks you first, and Android asks for permission. You can refuse, and change your choice later in Settings.</li>
+<li><strong>Modify audio settings:</strong> so web video and audio can play correctly.</li>
+<li><strong>Storage (Android 9 and older only):</strong> to save files you download.</li>
+<li><strong>VPN service:</strong> only to run the VPN feature described above.</li>
+<li><strong>Advertising ID:</strong> used by the ad network for the banner ads in Settings. You can reset or delete it in Android settings.</li>
+<li><strong>Display over other apps, notifications and foreground service:</strong> only for the floating mini-browser window you open yourself.</li>
+<li><strong>Biometrics:</strong> only to unlock private tabs, if you turn that on.</li>
+</ul>
+<p>Rusty reads the clipboard only when you tap "Paste &amp; go", or, if you turn the option on, to offer to open a copied link.</p>
+
+<h2>7. Sharing and selling</h2>
+<p>We do not sell, rent or share personal information, because we do not have any. Data goes to the third parties in section 4 only as a direct result of features you use.</p>
+
+<h2>8. Security</h2>
+<p>Your data is kept in Rusty's private storage, protected by the Android app sandbox. You can lock private tabs behind your screen lock, enable HTTPS-only mode, block pop-ups and trackers, and block screenshots. No method of storage or transmission is perfectly secure, so please also keep your device and Android System WebView up to date.</p>
+
+<h2>9. Retention and deleting your data</h2>
+<p>Because everything is stored on your device, you are in control of it:</p>
+<ul>
+<li>In the app, open <strong>Settings</strong> and use the clear data options for history, cookies, cache and site data. You can also set Rusty to clear your data when you close it.</li>
+<li>Uninstalling Rusty removes all of its stored data from your device.</li>
+<li>Files you downloaded and backup files you created are saved in your Downloads folder or the place you chose. Delete them with any file manager.</li>
+</ul>
+<p>Rusty has no accounts, so there is no account to delete, and we hold no data about you on our side to remove.</p>
+
+<h2>10. Children</h2>
+<p>Rusty is a general-purpose browser for adults aged 18 and over and is not directed to children. We do not knowingly collect any information from anyone, including children. Ads are not shown while kid safe mode is on.</p>
+
+<h2>11. Your rights</h2>
+<p>Depending on where you live (for example under the UK GDPR, EU GDPR or California privacy law), you may have rights to access, correct or delete personal data held about you. We do not hold personal data about you. If you have a question, contact us at the address above.</p>
+
+<h2>12. Third-party websites</h2>
+<p>Websites you open and extensions you install are not controlled by us and have their own privacy practices. Please review them.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>If we change how Rusty handles data, we will update this page and the date at the top before the change takes effect.</p>
+
+<h2>14. Contact</h2>
+<p>Questions or requests: <a href="mailto:mrdevcat@gmail.com">mrdevcat@gmail.com</a>.</p>
