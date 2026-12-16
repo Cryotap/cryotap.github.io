@@ -118,6 +118,7 @@ img.app-ico{border-radius:50%}
 .badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--card2);color:var(--sub);border:1px solid var(--line)}
 .badge.ok{background:color-mix(in srgb,#22c55e 18%,transparent);color:#22c55e;border-color:color-mix(in srgb,#22c55e 40%,transparent)}
 .badge.warning{background:color-mix(in srgb,#f97316 18%,transparent);color:#f97316;border-color:color-mix(in srgb,#f97316 40%,transparent)}
+.badge.error{background:color-mix(in srgb,#ef4444 18%,transparent);color:#ef4444;border-color:color-mix(in srgb,#ef4444 40%,transparent)}
 .app-links{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:14px;position:relative;z-index:2}
 .app-links .plain{color:var(--sub);font-size:14px;text-decoration:none}
 .app-links .plain:hover{color:var(--text);text-decoration:underline}
