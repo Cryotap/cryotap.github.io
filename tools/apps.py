@@ -31,7 +31,7 @@ APPS = [
         "name": "FerroFiles",
         "kind": "File manager",
         "tagline": "A fast file manager with a built-in archive tool, written in Rust. On Android now, with Windows and Linux versions coming.",
-        "status": "available",
+        "status": "warning",
         "icon": "assets/ferrofiles-192.png",
         "square_icon": True,
         "accent": "#c9531a",
