@@ -8,6 +8,7 @@ The website for Cryotap's apps, served by GitHub Pages from the root of this rep
 | App list | `/` (`index.html`) |
 | Rusty | `/Rusty.html`, legal and support pages in `/rusty/` |
 | FerroFiles | `/FerroFiles.html`, legal and support pages in `/ferrofiles/` |
+| Rusting | `/Rusting.html`, legal and support pages in `/rusting/` |
 
 `/privacy.html`, `/terms.html`, `/data-safety.html` and `/support.html` redirect to Rusty's pages so
 older store links keep working. `app-ads.txt` and the Google verification file stay at the root.

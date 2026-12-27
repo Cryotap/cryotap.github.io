@@ -39,4 +39,14 @@ APPS = [
         "download": PLAY_FERROFILES,
         "platforms": "Android, Windows and Linux soon",
     },
+    {
+        "slug": "rusting",
+        "name": "Rusting",
+        "kind": "Minecraft client",
+        "tagline": "A Minecraft: Java Edition launcher and Fabric client written mostly in Rust. Not an official Minecraft product.",
+        "status": "dev",
+        "accent": "#c4622d",
+        "on_accent": "#ffffff",
+        "platforms": "Windows, macOS and Linux",
+    },
 ]

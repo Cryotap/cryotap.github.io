@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" style="--accent:#c4622d;--on-accent:#ffffff">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rusting - Minecraft client</title>
+<meta name="description" content="A Minecraft: Java Edition launcher and Fabric client written mostly in Rust. Not an official Minecraft product.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="logo" aria-hidden="true"></span>Cryotap's Apps</a><button type="button" class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav id="nav"><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot" src="assets/icon-192.png" alt="">Rusty<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#ff3347;--on-accent:#ffffff"><div class="menu-h">Rusty</div><a href="Rusty.html">Overview</a><a href="rusty/privacy.html">Privacy policy</a><a href="rusty/data-safety.html">Data safety</a><a href="rusty/terms.html">Terms</a><a href="rusty/support.html">Support</a></div></div><div class="dd"><button type="button" class="dd-btn" aria-expanded="false"><img class="dot sq" src="assets/ferrofiles-192.png" alt="">FerroFiles<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c9531a;--on-accent:#ffffff"><div class="menu-h">FerroFiles</div><a href="FerroFiles.html">Overview</a><a href="ferrofiles/privacy.html">Privacy policy</a><a href="ferrofiles/data-safety.html">Data safety</a><a href="ferrofiles/terms.html">Terms</a><a href="ferrofiles/support.html">Support</a></div></div><div class="dd cur"><button type="button" class="dd-btn" aria-expanded="false"><span class="dot mono" style="--accent:#c4622d;--on-accent:#ffffff" aria-hidden="true">R</span>Rusting<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="menu" style="--accent:#c4622d;--on-accent:#ffffff"><div class="menu-h">Rusting</div><a href="Rusting.html">Overview</a><a href="rusting/privacy.html">Privacy policy</a><a href="rusting/data-safety.html">Data safety</a><a href="rusting/terms.html">Terms</a><a href="rusting/support.html">Support</a></div></div></nav></div></header>
+<div class="subbar" style="--accent:#c4622d;--on-accent:#ffffff"><div class="subbar-in"><span class="dot mono" style="--accent:#c4622d;--on-accent:#ffffff" aria-hidden="true">R</span><strong>Rusting</strong><nav aria-label="Rusting pages"><a href="Rusting.html" aria-current=page>Overview</a><a href="rusting/privacy.html">Privacy policy</a><a href="rusting/data-safety.html">Data safety</a><a href="rusting/terms.html">Terms</a><a href="rusting/support.html">Support</a></nav></div></div><main>
+<section class="hero">
+<h1>Rusting Client</h1>
+<p class="lead">A Minecraft: Java Edition launcher and Fabric client for Windows, macOS and Linux, mostly written in Rust.</p>
+<div class="btns"><span class="btn disabled" aria-disabled="true">Coming soon</span><a class="btn alt" href="rusting/privacy.html">Privacy policy</a></div>
+<p class="note">In development. You need your own copy of Minecraft: Java Edition. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+</section>
+
+<section class="grid">
+<div class="card"><h3>Its own launcher</h3><p>Sign in with your Microsoft account in your browser, pick a version and play.</p></div>
+<div class="card"><h3>Official downloads</h3><p>Game files and Java come from Mojang, Fabric from FabricMC and other mods from Modrinth.</p></div>
+<div class="card"><h3>Mods you can switch off</h3><p>Mods that some servers may ban are off by default and carry a warning.</p></div>
+<div class="card"><h3>Cosmetics</h3><p>Purely visual items, seen only by other Rusting users. Some are paid; the mods are not.</p></div>
+</section>
+
+<section>
+<h2>Versions</h2>
+<p>Rusting is being built for Minecraft 1.21.1 and 26.4. The 26.4 client mod is not ready yet.</p>
+</section>
+
+<section>
+<h2>Signing in</h2>
+<p>The launcher opens Microsoft's own sign-in page. Rusting never sees your password. It uses the Minecraft services only to check that you own the game and to start it. There is no offline or cracked play.</p>
+</section>
+
+<section>
+<h2>Questions</h2>
+<p>See <a href="rusting/support.html">Support</a>, or read the <a href="rusting/privacy.html">privacy policy</a>, <a href="rusting/data-safety.html">data safety summary</a> and <a href="rusting/terms.html">terms</a>.</p>
+</section>
+
+</main>
+<footer><div class="foot-in"><a href="index.html">All apps</a><a href="Rusting.html">Rusting</a><a href="rusting/privacy.html">Privacy policy</a><a href="rusting/data-safety.html">Data safety</a><a href="rusting/terms.html">Terms</a><a href="rusting/support.html">Support</a><span>&copy; 2026 Cryotap. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</span></div></footer>
+<script>
+(function(){
+var nav=document.querySelector('.nav'),burger=nav.querySelector('.burger');
+function closeAll(except){nav.querySelectorAll('.dd.open').forEach(function(d){if(d!==except){d.classList.remove('open');d.querySelector('.dd-btn').setAttribute('aria-expanded','false')}})}
+nav.querySelectorAll('.dd-btn').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var d=b.parentNode,o=!d.classList.contains('open');closeAll(d);d.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+burger.addEventListener('click',function(e){e.stopPropagation();var o=!nav.classList.contains('show');nav.classList.toggle('show',o);burger.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(){closeAll()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();nav.classList.remove('show');burger.setAttribute('aria-expanded','false')}});
+})();
+</script>
+</body>
+</html>

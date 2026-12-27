@@ -83,6 +83,8 @@ def footer(base, app=None):
         note = f"&copy; 2026 {DEVELOPER}. {esc(app['name'])} is an independent app."
         if app["slug"] == "rusty":
             note = f"&copy; 2026 {DEVELOPER}. Rusty is an independent browser and is not affiliated with Google, Opera, Brave or Mozilla."
+        if app["slug"] == "rusting":
+            note = f"&copy; 2026 {DEVELOPER}. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft."
         return f'<footer><div class="foot-in">{links}<span>{note}</span></div></footer>'
     cols = "".join(
         f'<div><h4>{esc(a["name"])}</h4>'
@@ -92,7 +94,7 @@ def footer(base, app=None):
     )
     return (
         f'<footer><div class="foot-in foot-cols">{cols}</div>'
-        f'<div class="foot-in"><span class="foot-note">&copy; 2026 {DEVELOPER}. The apps here are independent and not affiliated with Google, Microsoft, Opera, Brave or Mozilla.</span></div></footer>'
+        f'<div class="foot-in"><span class="foot-note">&copy; 2026 {DEVELOPER}. The apps here are independent and not affiliated with Google, Microsoft, Mojang, Opera, Brave or Mozilla.</span></div></footer>'
     )
 
 
@@ -111,6 +113,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();
 def page(title, desc, body, base="", app=None, active=None, extra_head="", noindex=False):
     style = f' style="{style_vars(app)}"' if app else ""
     sub = subbar(app, base, active) if app else ""
+    if app is None and base == "":
+        icons = '<link rel="icon" type="image/png" href="/assets/favicon.png">\n<link rel="apple-touch-icon" href="/assets/favicon.png">'
+    else:
+        icons = f'<link rel="icon" href="{base}assets/favicon.png">\n<link rel="apple-touch-icon" href="{base}assets/icon-192.png">'
     robots = '<meta name="robots" content="noindex">' if noindex else ""
     return f"""<!doctype html>
 <html lang="en"{style}>
@@ -119,8 +125,7 @@ def page(title, desc, body, base="", app=None, active=None, extra_head="", noind
 {extra_head}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-{robots}<link rel="icon" href="{base}assets/favicon.png">
-<link rel="apple-touch-icon" href="{base}assets/icon-192.png">
+{robots}{icons}
 <link rel="stylesheet" href="{base}assets/style.css">
 </head>
 <body>
@@ -145,10 +150,12 @@ def write(rel, text):
 def build_hub():
     cards = []
     for a in APPS:
-        avail = a["status"] == "available"
-        badge = '<span class="badge ok">Available</span>' if avail else '<span class="badge">In development</span>'
+        badge = {
+            "available": '<span class="badge ok">Available</span>',
+            "warning": '<span class="badge warning">Testing</span>',
+        }.get(a["status"], '<span class="badge">In development</span>')
         cta = ""
-        if avail:
+        if a.get("download"):
             cta = f'<a class="btn sm" href="{a["download"]}">Google Play</a>'
         cards.append(
             f'<article class="app-card" style="{style_vars(a)}">'
