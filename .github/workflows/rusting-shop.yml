@@ -1,0 +1,31 @@
+name: Rusting shop
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: rusting-shop
+jobs:
+  unlock:
+    runs-on: ubuntu-latest
+    env:
+      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+    steps:
+      - if: env.STRIPE_KEY != ''
+        uses: actions/checkout@v4
+      - if: env.STRIPE_KEY != ''
+        run: python3 .github/rusting_shop.py
+      - if: env.STRIPE_KEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet rusting/owned.txt && exit 0
+          git config user.name "rusting-shop"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -qm "Update cosmetic owners" rusting/owned.txt
+          git pull -q --rebase
+          git push -q
+          # pushes made by a workflow do not rebuild Pages on their own
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
